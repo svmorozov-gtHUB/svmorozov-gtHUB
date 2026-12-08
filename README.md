@@ -48,6 +48,7 @@ Here are some ideas to get you started:
 * 📱 **[Расчет ключевых метрик, Проверка гипотез. Анализ результатов A/B-тест](https://github.com/svmorozov-gtHUB/Yprojects/tree/1c4bc024e8ad2fa5ae563f9b675f81120607dbe2/Books)**
 * 📱 **[Подготовка и проведение A/B - теста](https://github.com/svmorozov-gtHUB/Yprojects/tree/9aaa830554af2960888c82520fea46c89910e614/AB-Testing)**
 * 📱 **[Анализ рынка общепита Москвы(исследовательский анализ данных](https://github.com/svmorozov-gtHUB/Yprojects/tree/9aaa830554af2960888c82520fea46c89910e614/Food)**
+* 📱 **[Визуализация данных. Дашборд(Yandex DataLens)](https://github.com/svmorozov-gtHUB/Yprojects/tree/2908de8ada717402e68d05b1c736ce9364c5d2d0/DashBoard-TEDConf)**
 <!--* 🗄 **[Оптимизация SQL-запросов](ссылка_на_папку_или_ноутбук)** — Сборник бизнес-скриптов с оконными функциями для выгрузки сквозных метрик из базы данных.-->
 
 ---
